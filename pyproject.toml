@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "memory-detective"
+version = "0.1.0"
+description = "Explain why your Linux RAM is full"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["linux", "memory", "ram", "proc", "smaps", "profiling"]
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Monitoring",
+]
+
+[project.optional-dependencies]
+pretty = ["rich>=13"]
+
+[project.scripts]
+memory-detective = "memdetective.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["memdetective*"]
