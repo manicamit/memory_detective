@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+memdetective/__init__.py
+memdetective/analyze.py
+memdetective/cli.py
+memdetective/proc.py
+memdetective/render.py
+memory_detective.egg-info/PKG-INFO
+memory_detective.egg-info/SOURCES.txt
+memory_detective.egg-info/dependency_links.txt
+memory_detective.egg-info/entry_points.txt
+memory_detective.egg-info/requires.txt
+memory_detective.egg-info/top_level.txt
+tests/test.py
